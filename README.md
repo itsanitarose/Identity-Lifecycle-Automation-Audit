@@ -62,20 +62,17 @@ The review takes place on **Monday 7 December**, before Friday’s freeze. Compl
 
 | Root cause | Technical failure | Case |
 | --- | --- | --- |
-| **Email used as the identity matching key** | Email is a **mutable attribute**, meaning it can change. The automation failed to match Leah’s updated HR record to her existing account and created another one, leaving the old account active. Matching did not use a stable identifier, such as HR employee ID. | **Leah Morgan / Ortiz** |
-| **Privileged access assigned from an unchecked job code** | On rehire, the provisioning rule mapped Dan’s stale `IT-SYSADMIN` job code directly to `Server-Admins`. It did not validate the code against his new role or require approval for privileged access. | **Dan Price** |
-| **Nightly processing with no immediate dismissal path** | The automation reads HR only at **23:00** and schedules leaver disablement for **23:59 on the termination date**. There is no immediate dismissal path to bypass this schedule. Omar’s account remained usable for almost nine hours after his 15:00 dismissal. The download occurred during that gap. | **Omar Haddad** |
-| **Additive-only mover logic** | The automation added new department groups without reviewing existing memberships against the new role. This caused **privilege creep**. No **segregation of duties check** prevented Priya from holding the conflicting permissions to create invoices and approve payments. | **Priya Shah** |
-| **Contractor accounts outside the HR-driven lifecycle, with optional end dates** | Manual account creation allowed a missing end date. The rules did not require a recorded expiry or ensure disablement when the contract ended. The account remained active after 30 November and signed in on 5 December. | **`c.nguyen-ext`** |
+| **Email used as the identity matching key** | Email can change. The automation treated Leah’s new address as a new identity and left her original account active. A stable HR employee ID would have matched both records. | **Leah Morgan / Ortiz** |
+| **Privileged access assigned from an unchecked job code** | On rehire, a stale `IT-SYSADMIN` code granted `Server-Admins` without checking Dan’s current duties or requiring approval. | **Dan Price** |
+| **Nightly processing with no immediate dismissal path** | The job reads HR records at **23:00** and disables leavers at **23:59**. With no immediate dismissal path, the account stayed active for nearly nine hours after Omar’s **15:00** dismissal. | **Omar Haddad** |
+| **Additive-only mover logic** | The rule added Finance groups without removing old Billing access. It had no segregation-of-duties check to catch the invoice creation and payment approval conflict. | **Priya Shah** |
+| **Contractor accounts outside the HR-driven lifecycle, with optional end dates** | Manual provisioning allowed a blank end date, leaving no expiry to trigger account disablement. | **`c.nguyen-ext`** |
 
-**Maria Silva:** No rule failure identified. Her account was disabled and group memberships were retained in line with the HR-approved parental leave policy.
+**Maria Silva** · The account was disabled and group memberships were retained under the approved parental leave policy.
 
-**Additional design concern:** Leavers retain group memberships for 30 days after disablement. If an account is mistakenly re-enabled during that period, those permissions remain available. This did not cause Omar’s download, which happened before disablement.
+**Additional design concern** · Leavers keep their group memberships for 30 days after disablement. If an account is re-enabled by mistake, its old access could return. Omar’s download happened before disablement.
 
-**Control assurance checks:** The automation went live in the summer and was assumed to be working, yet this week’s spot check identified five problem cases. We should check whether reconciliation and alerting were in place, what they covered, and whether any alerts were generated or acted on.
-
-<br>
-
+**Control assurance checks** · Check whether reconciliation and alerts were in place, what failures they covered, and whether anyone acted on the alerts.
 
 ## 04. Rewritten lifecycle rules
 
