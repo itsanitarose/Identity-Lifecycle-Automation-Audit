@@ -87,20 +87,18 @@ The review takes place on **Monday 7 December**, before Friday’s freeze. Compl
 
 ## 05. Message to HR
 
-Subject: Urgent: Immediate notification for dismissed employee accounts
+**Subject** · Immediate dismissal notifications
 
 Hi [HR Lead],
 
-A recent review found that one dismissed employee's account remained active for nearly nine hours, because access removal waited for the scheduled cutoff. This leaves a security risk, as the person could still reach company systems after leaving.
+Our review found that a dismissed employee’s account stayed active for nearly nine hours because access removal waited for the nightly job. The account downloaded 2.1 GB during that gap.
 
-Could HR please notify the IAM team directly for all immediate dismissals? Please send the employee ID and effective time, beforehand where possible or immediately otherwise. We will confirm once access is removed.
+Please notify IAM directly when an immediate dismissal is confirmed. Include the employee ID and the exact time the dismissal takes effect. Send the details in advance where possible, or as soon as the dismissal takes effect. IAM will confirm once access has been removed.
 
-Please confirm by Friday 18 December whether HR can do this.
+Could you confirm by Friday 18 December whether HR can adopt this process?
 
-Thank you,
+Thanks,  
 Anita Rose
-
-<BR>
 
 ## 06. Why use HR employee ID instead of email?
 
