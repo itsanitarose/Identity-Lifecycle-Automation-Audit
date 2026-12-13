@@ -33,7 +33,9 @@
 
 <BR>
 
-## 01. Case by case risk assessment
+## 01. JML Automation Review: six cases
+
+**Summary:** Dan Price, Omar Haddad, Priya Shah and c.nguyen-ext require urgent action. Omar and c.nguyen-ext are possible security incidents requiring immediate escalation. Leah Morgan needs action this week, before the freeze. Maria Silva’s case is working as designed.
 
 | Person | What went wrong | Risk | Reason | Remediation |
 | --- | --- | --- | --- | --- |
