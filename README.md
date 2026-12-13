@@ -23,7 +23,9 @@
 <td>
 
 **🛡️ Decision** <BR><BR>
-Treat the five failing cases as possible security incidents requiring investigation and urgent access correction. Maria’s leave arrangement follows approved policy and needs no corrective action. Address current exposures through the approved urgent-response process, with manual controls until permanent automation changes are approved.
+**Escalate Omar’s post-dismissal download and the contractor’s post-expiry sign-in to Incident Response now.** Before Friday’s freeze, remove Dan’s unapproved server admin access and Priya’s conflicting Billing access, and resolve Leah’s duplicate account. Maria’s account followed the approved leave policy.
+
+If urgent access work is still open when the freeze starts, request an exception. Put permanent automation changes through normal approval.
 </tr>
 </table>
 
