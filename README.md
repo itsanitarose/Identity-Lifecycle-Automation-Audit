@@ -48,6 +48,8 @@
 | Maria Silva, HR | **No failure identified.** The automation disabled her account during parental leave and retained group memberships, as required by HR policy. | Low | The account is disabled, retained memberships follow policy and no unusual activity was reported. | No immediate remediation required. Keep the account disabled during leave and review access against her current role before reactivation. |
 
 <br>
+<p><strong>Assessment basis:</strong> Decisions follow the <a href="https://csrc.nist.gov/glossary/term/incident">NIST incident definition</a>. “Yes” flags a possible incident requiring investigation. The Incident Response Lead confirms the classification based on the evidence.</p>
+<br>
 
 ## 02. What's urgent this week
 
