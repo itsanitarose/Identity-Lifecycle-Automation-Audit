@@ -15,3 +15,27 @@
 <BR>
 
 **Supporting information:** [Scenario Brief and Data](Scenario%20Brief%20and%20Data.md)
+
+<BR>
+
+<table>
+<tr>
+<td>
+
+**🛡️ Decision**
+
+</tr>
+</table>
+<BR><BR>
+
+
+
+
+<BR>
+
+## 01. Case by case risk assessment
+
+| Person | What went wrong | Risk | Reason | Remediation |
+| --- | --- | --- | --- | --- |
+| Leah Morgan, Billing | **Identity matching failed.** Matching on email treated a name change as a new joiner, creating a duplicate account while leaving the original enabled. | High | Two live accounts exist for one person. The old account retains Billing access and may be missed during future leaver processing. Both signed in this week, and the activity needs to be tied to Leah. | Confirm both sign-ins with Leah and check IPs, devices and timestamps. Transfer required mailbox access and data to l.ortiz, then disable l.morgan and revoke its sessions. Escalate unexplained activity to Security. |
+| Dan Price, IT | **Privileged access was assigned as birthright access.** A stale job code on rehire triggered automatic Server-Admins membership, without approval or validation against his current role. This violated least privilege. | High | Server administrator privileges exceed his password-reset duties, exposing servers to misuse or accidental changes. | Remove Server-Admins membership and revoke active sessions. Grant password-reset permissions only and have HR correct his job code. Review privileged activity and escalate unexplained use to Security. |
