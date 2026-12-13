@@ -102,11 +102,8 @@ Anita Rose
 
 ## 06. Why use HR employee ID instead of email?
 
-An email address is a **mutable attribute**, meaning it can change. A permanent, unique HR employee ID provides a stable link to the same person through name changes, moves and rehires, provided it is retained and never reassigned.
+Email can change. A unique HR employee ID lets IAM match HR records to the same person through name changes, moves and rehires, provided the ID is retained and never reassigned.
 
-It would have prevented two problems in **Leah’s case**:
+In **Leah’s case**, the ID would have matched her updated HR record to `l.morgan`. IAM could then update the existing account and avoid leaving two active accounts with Billing access.
 
-1. **A duplicate account being created:** Her updated HR record would have matched her existing account instead of creating `l.ortiz`.
-2. **The original account remaining active alongside the new one:** The automation would have updated the existing account rather than leaving `l.morgan` active with its groups alongside a second account.
-
-For **Dan**, the ID would help link his employment records, but preventing inappropriate admin access also requires checking his current role and approving privileged permissions.
+In **Dan’s case**, the ID would link his rehire to his previous record. IAM would still need to verify his current duties and obtain approval before granting `Server-Admins` access.
