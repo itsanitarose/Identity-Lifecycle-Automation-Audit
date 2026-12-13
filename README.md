@@ -83,3 +83,37 @@ The scenario date is Monday 7 December, before Friday's freeze. Complete urgent 
 
 **Control assurance checks:** The automation went live in the summer and was assumed to be working, yet this week’s spot check identified five problem cases. We should check whether reconciliation and alerting were in place, what they covered, and whether any alerts were generated or acted on.
 
+<br>
+
+
+## 04. Rewritten lifecycle rules
+
+| Lifecycle | Revised rule |
+| --- | --- |
+| **Joiner and rehire** | Match people using a permanent HR employee ID, never email. Update existing accounts for name changes. Before creating or reactivating an account, confirm the current role and review previous access. Grant only what the role needs. `Server-Admins` and other privileged access require manager and system-owner approval. |
+| **Mover** | At the transfer time confirmed by HR and the manager, remove access no longer needed and add approved access for the new role. Check for conflicting duties, such as creating invoices and approving the same payments. Temporary old access needs approval, an expiry date and the same conflict check. |
+| **Leaver** | Disable access at the confirmed leaving date and time. Revoke active sessions, remove groups and roles, and verify completion. Keep the disabled account for 90 days unless approved retention or preservation requirements say otherwise. |
+| **Immediate dismissal** | HR must urgently coordinate with IT or IAM so access is removed when the dismissal takes effect. Bypass the nightly schedule. Use manual removal if needed, confirm completion and escalate failures immediately. |
+| **Contractor** | Require a named sponsor, approved access and a contract end date and time before activation. Disable access and revoke sessions at expiry. Extensions need Procurement confirmation and sponsor approval before the deadline. Procurement must notify IAM of early endings or extensions. |
+| **Leave of absence** | Disable the account and revoke sessions, retaining groups under HR policy. Confirm the return with HR and review permissions before restoring access. |
+
+<BR>
+
+
+## 05. Message to HR
+
+Subject: Urgent: Immediate notification for dismissed employee accounts
+
+Hi [HR Lead],
+
+A recent review found that one dismissed employee's account remained active for nearly nine hours, because access removal waited for the scheduled cutoff. This leaves a security risk, as the person could still reach company systems after leaving.
+
+Could HR please notify the IAM team directly for all immediate dismissals? Please send the employee ID and effective time, beforehand where possible or immediately otherwise. We will confirm once access is removed.
+
+Please confirm by Friday 18 December whether HR can do this.
+
+Thank you,
+Anita Rose
+
+<BR>
+
