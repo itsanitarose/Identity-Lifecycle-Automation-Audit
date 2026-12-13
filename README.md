@@ -64,6 +64,22 @@
 
 The scenario date is Monday 7 December, before Friday's freeze. Complete urgent corrections now. If any remain outstanding during the freeze, use its urgent-change exception rather than defer them until January.
 
+<br>
 
 
+## 03. Root causes
+
+| Root cause | Technical failure | Case |
+| --- | --- | --- |
+| **Email used as the identity matching key** | Email is a **mutable attribute**, meaning it can change. The automation failed to match Leah’s updated HR record to her existing account and created another one, leaving the old account active. Matching did not use a stable identifier, such as HR employee ID. | **Leah Morgan / Ortiz** |
+| **Privileged access assigned from an unchecked job code** | On rehire, the provisioning rule mapped Dan’s stale `IT-SYSADMIN` job code directly to `Server-Admins`. It did not validate the code against his new role or require approval for privileged access. | **Dan Price** |
+| **Nightly processing with no immediate dismissal path** | The automation reads HR only at **23:00** and schedules leaver disablement for **23:59 on the termination date**. There is no immediate dismissal path to bypass this schedule. Omar’s account remained usable for almost nine hours after his 15:00 dismissal. The download occurred during that gap. | **Omar Haddad** |
+| **Additive-only mover logic** | The automation added new department groups without reviewing existing memberships against the new role. This caused **privilege creep**. No **segregation of duties check** prevented Priya from holding the conflicting permissions to create invoices and approve payments. | **Priya Shah** |
+| **Contractor accounts outside the HR-driven lifecycle, with optional end dates** | Manual account creation allowed a missing end date. The rules did not require a recorded expiry or ensure disablement when the contract ended. The account remained active after 30 November and signed in on 5 December. | **`c.nguyen-ext`** |
+
+**Maria Silva:** No rule failure identified. Her account was disabled and group memberships were retained in line with the HR-approved parental leave policy.
+
+**Additional design concern:** Leavers retain group memberships for 30 days after disablement. If an account is mistakenly re-enabled during that period, those permissions remain available. This did not cause Omar’s download, which happened before disablement.
+
+**Control assurance checks:** The automation went live in the summer and was assumed to be working, yet this week’s spot check identified five problem cases. We should check whether reconciliation and alerting were in place, what they covered, and whether any alerts were generated or acted on.
 
