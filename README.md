@@ -14,7 +14,7 @@
 
 <BR>
 
-**Supporting information:** [Scenario Brief and Data](Scenario%20Brief%20and%20Data.md)
+**Supporting information:** [Case Brief and Data](Case%20Brief%20and%20Data.md)
 
 <BR><BR>
 
