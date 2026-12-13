@@ -1,8 +1,6 @@
 # Supporting Information
 
-## Northwind Health scenario
-
-Northwind Health is a fictional 120-person US healthcare SaaS company that stores patient data (ePHI) for around 400 clinics. The Christmas change freeze starts on Friday. Urgent issues must be identified before the freeze.
+ The Christmas change freeze starts on Friday. Urgent issues must be identified before the freeze.
 
 The scenario date is Monday 7 December 2026.
 
@@ -28,20 +26,4 @@ An HR automation spot check has found six cases. The manager has requested an as
 | `c.nguyen-ext`, contractor | Not in HR. Procurement says the contract ended on 30 November. | Account created manually on 2 October with no end date. | The account signed in on Saturday 5 December. |
 | Maria Silva, HR | On parental leave from 1 November. | Disabled the account and kept the groups. | Nothing unusual. |
 
-## Required deliverables
 
-1. For each case, explain what went wrong or whether nothing went wrong, assign High, Medium or Low risk with one line explaining why, and state the immediate fix.
-2. Identify possible security incidents, who should be told and why these cannot wait until January despite the freeze.
-3. Identify at least four flaws in the automation rules that caused these cases.
-4. Rewrite the joiner, mover, leaver and contractor rules in plain English, including immediate dismissal.
-5. Write a message to HR of no more than 100 words, asking for the one change to their work that would help most.
-
-**Bonus**
-
-Explain why HR employee ID should link a person to their account instead of email address. Identify two problems in the table that this would have prevented.
-
-## Source
-
-Adapted from Marius Poskus's Week 10 challenge, “Northwind, the Last Week Before the Freeze”, IAM exercise “The Automation That Got It Wrong”, supplied in the challenge screenshots.
-
-All people and organisations in this scenario are fictional. This document records the exercise information. Findings and recommendations belong in the audit README.
