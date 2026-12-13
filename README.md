@@ -78,15 +78,12 @@ The review takes place on **Monday 7 December**, before Friday’s freeze. Compl
 
 | Lifecycle | Revised rule |
 | --- | --- |
-| **Joiner and rehire** | Match people using a permanent HR employee ID, never email. Update existing accounts for name changes. Before creating or reactivating an account, confirm the current role and review previous access. Grant only what the role needs. `Server-Admins` and other privileged access require manager and system-owner approval. |
-| **Mover** | At the transfer time confirmed by HR and the manager, remove access no longer needed and add approved access for the new role. Check for conflicting duties, such as creating invoices and approving the same payments. Temporary old access needs approval, an expiry date and the same conflict check. |
-| **Leaver** | Disable access at the confirmed leaving date and time. Revoke active sessions, remove groups and roles, and verify completion. Keep the disabled account for 90 days unless approved retention or preservation requirements say otherwise. |
-| **Immediate dismissal** | HR must urgently coordinate with IT or IAM so access is removed when the dismissal takes effect. Bypass the nightly schedule. Use manual removal if needed, confirm completion and escalate failures immediately. |
-| **Contractor** | Require a named sponsor, approved access and a contract end date and time before activation. Disable access and revoke sessions at expiry. Extensions need Procurement confirmation and sponsor approval before the deadline. Procurement must notify IAM of early endings or extensions. |
-| **Leave of absence** | Disable the account and revoke sessions, retaining groups under HR policy. Confirm the return with HR and review permissions before restoring access. |
-
-<BR>
-
+| **Joiner and rehire** | Match accounts by permanent HR employee ID. Update the existing account after a name change. Before creating or reactivating an account, verify the current role, review previous access and grant only what the role needs. Privileged access requires manager and system-owner approval. |
+| **Mover** | At the transfer time agreed by HR and the manager, remove access the employee no longer needs and grant approved access for the new role. Check for conflicting duties. Any temporary overlap needs approval, an expiry date and the same conflict check. |
+| **Leaver** | At the confirmed exit date and time, disable the account, revoke sessions, remove groups and roles, and verify completion. Retain the disabled account for 90 days unless approved retention or evidence preservation rules require otherwise. |
+| **Immediate dismissal** | HR gives IAM the employee ID and effective time. IAM bypasses the nightly job and removes access when the dismissal takes effect. Use manual removal if needed, confirm completion and escalate failures immediately. |
+| **Contractor** | Require a named sponsor, approved access and an end date and time before activation. Disable the account and revoke sessions at expiry. Extensions need Procurement confirmation and sponsor approval before the deadline. Procurement notifies IAM of early endings and approved extensions. |
+| **Leave of absence** | Disable the account and revoke sessions. Retain group memberships under HR policy. Confirm the return with HR and review access before reactivation. |
 
 ## 05. Message to HR
 
