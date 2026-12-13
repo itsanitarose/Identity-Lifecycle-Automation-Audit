@@ -1,6 +1,6 @@
 # Identity Lifecycle Automation Audit
 
-**Outcome:** <BR><BR>
+**Outcome:** Reviewed six identity lifecycle cases, identified five rule failures and proposed fixes. Prioritised urgent access risks during the change freeze and rewrote the rules to prevent repeat failures. <BR><BR>
 **IAM skills demonstrated:** joiner, mover and leaver automation: finding where the rules break, which failures are security problems, and rewriting the rules.
 
 <br>
@@ -16,22 +16,19 @@
 
 **Supporting information:** [Scenario Brief and Data](Scenario%20Brief%20and%20Data.md)
 
-<BR>
+<BR><BR>
 
 <table>
 <tr>
 <td>
 
-**🛡️ Decision**
-
+**🛡️ Decision** <BR><BR>
+Treat the five failing cases as possible security incidents requiring investigation and urgent access correction. Maria’s leave arrangement follows approved policy and needs no corrective action. Address current exposures through the approved urgent-response process, with manual controls until permanent automation changes are approved.
 </tr>
 </table>
+
 <BR><BR>
 
-
-
-
-<BR>
 
 ## 01. JML Automation Review: six cases
 
