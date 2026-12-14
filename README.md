@@ -93,11 +93,11 @@ The review takes place on **Monday 7 December**, before Friday’s freeze. Compl
 
 Hi [HR Lead],
 
-Our review found that a dismissed employee’s account stayed active for nearly nine hours because access removal waited for the nightly job. The account downloaded 2.1 GB during that gap.
+Our review found that a dismissed employee’s account stayed active for nearly nine hours and downloaded 2.1 GB after dismissal.
 
-Please notify IAM directly when an immediate dismissal is confirmed. Include the employee ID and the exact time the dismissal takes effect. Send the details in advance where possible, or as soon as the dismissal takes effect. IAM will confirm once access has been removed.
+Please call IAM before every immediate dismissal meeting. Provide the employee ID and the exact time the dismissal takes effect so we can coordinate access removal for that moment, without waiting for the nightly job. We will confirm once access has been removed.
 
-Could you confirm by Friday 18 December whether HR can adopt this process?
+Could you confirm by Friday 11 December whether HR agrees to this process and can put it into practice?
 
 Thanks,  
 Anita Rose
